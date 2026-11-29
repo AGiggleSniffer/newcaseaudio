@@ -16,18 +16,16 @@ export default function findElements() {
 
 		try {
 			if (!sidebar) sidebar = ele.querySelector("sn-canvas-toolbar");
-			if (!cases) cases = ele.querySelector("tbody");
+			if (!cases) cases = ele.querySelector("#item-resizable_panes_1");
 			if (!refresh) {
-				const check = ele.querySelector(
-					"sn-record-list-declarative-actions-wrapper",
-				)?.shadowRoot?.childNodes[0];
+				const check = ele.querySelector(".uiaction-bar-btn-container")
+					?.childNodes[0];
 
 				if (!(check instanceof HTMLElement)) {
 					throw new TypeError("Not HTMLElement");
 				}
 
-				refresh = check?.shadowRoot?.childNodes[0].childNodes[0]
-					.childNodes[0].childNodes[0] as HTMLElement;
+				refresh = check.shadowRoot?.childNodes[0] as HTMLElement;
 			}
 		} catch (e) {
 			if (!(e instanceof TypeError)) console.error(e);

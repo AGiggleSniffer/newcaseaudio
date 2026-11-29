@@ -60,8 +60,11 @@ const loop = (
 	setTimeout(() => {
 		const intialLength = caseSet.size;
 
-		tbody.querySelectorAll("tr").forEach((e) => {
-			const tooltip = e.childNodes[2];
+		const first = tbody.childNodes[0] as HTMLElement;
+		const parent = first?.shadowRoot?.childNodes[0]?.childNodes[0];
+		(parent as HTMLElement).querySelectorAll("tr").forEach((e) => {
+			const tooltip = e.childNodes[2]?.childNodes[0]?.childNodes[0];
+
 			if (tooltip instanceof HTMLElement) {
 				caseSet.add(tooltip.dataset.tooltip ?? "");
 			}
