@@ -2,7 +2,7 @@
 // @name         New Case Audio
 // @tag          audio
 // @namespace    http://tampermonkey.net/
-// @version      2.2.1
+// @version      2.2.2
 // @description  Audio output when a new case is detected
 // @author       Chris
 // @match        https://necam.servicenowservices.com/*
