@@ -17,7 +17,7 @@ const userscriptMetadata = `\
 // @grant        none
 // @run-at       document-end
 // @downloadURL  https://raw.githubusercontent.com/AGiggleSniffer/newcaseaudio/refs/heads/main/dist/main.user.js
-// @updateURL    https://raw.githubusercontent.com/AGiggleSniffer/newcaseaudio/refs/heads/main/dist/main.user.js
+// @updateURL    https://github.com/AGiggleSniffer/newcaseaudio/raw/refs/heads/main/dist/main.user.js
 // ==/UserScript==
 `;
 
